@@ -153,7 +153,7 @@
     }
     const v = bytes[0x14];
     const what = formats[v] ?? 'an ACE format newer than Access 365';
-    say(`<b>${name}</b> is an Access database in ${what}. ACCDB Studio opens it${v === 0 ? ' read only' : ''}.`);
+    say(`<b>${name}</b> is an Access database in ${what}. ACCDB Studio opens it${v === 0 ? ' read only' : ''}. <a href="https://apps.apple.com/app/accdb-studio/id6823672125?mt=12">Get it on the Mac App Store</a>`);
     const ext = (f.name.split('.').pop() || '').toLowerCase();
     const tab = tabs.findIndex((t) => t.id === `t-${ext}`);
     pick(tab >= 0 ? tab : (v <= 1 ? 1 : 0));
